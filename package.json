@@ -12,8 +12,11 @@
   "author": "Amanda Mechi",
   "type": "module",
   "main": "server.js",
-  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "set NODE_OPTIONS=--experimental-vm-modules && jest"
+  },
+  "dependencies": {
+    "jest": "^30.0.5",
+    "save-dev": "^0.0.1-security"
   }
 }
