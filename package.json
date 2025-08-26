@@ -1,0 +1,19 @@
+{
+  "name": "tsof-01-back",
+  "version": "1.0.0",
+  "description": "Aula Inicial de Teste de Software - BackEnd",
+  "keywords": [
+    "javascript",
+    "NodeJS",
+    "Testes",
+    "Jest"
+  ],
+  "license": "MIT",
+  "author": "Amanda Mechi",
+  "type": "module",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
